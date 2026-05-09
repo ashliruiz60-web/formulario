@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ficha de Ingreso Escolar</title>
+
+    <link rel="stylesheet" href="estilos13.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <!-- ENCABEZADO INSTITUCIONAL -->
+        <div class="encabezado">
+
+            <div class="logo">
+                <img src="logo-COBAEH-3.svg" alt="Logo Institucional">
+            </div>
+
+            <div class="institucion">
+                <h2>COLEGIO DE BACHILLERES DEL ESTADO DE HIDALGO</h2>
+                <p>Departamento de Servicios Escolares</p>
+                <p>Ciclo Escolar 2026 - 2027</p>
+            </div>
+
+        </div>
+
+        <!-- TITULO -->
+        <div class="titulo">
+            <h1>FICHA DE INGRESO ESCOLAR</h1>
+        </div>
+
+        <form>
+
+            <!-- DATOS GENERALES -->
+            <fieldset>
+                <legend>DATOS GENERALES DEL ALUMNO</legend>
+
+                <div class="fila">
+                    <div class="campo">
+                        <label>Nombre completo:</label>
+                        <input type="text">
+                    </div>
+
+                    <div class="campo">
+                        <label>Edad:</label>
+                        <input type="number">
+                    </div>
+                </div>
+
+                <div class="fila">
+                    <div class="campo">
+                        <label>Fecha de nacimiento:</label>
+                        <input type="date">
+                    </div>
+
+                    <div class="campo">
+                        <label>CURP:</label>
+                        <input type="text">
+                    </div>
+                </div>
+
+                <div class="fila">
+                    <div class="campo">
+                        <label>Correo electrónico:</label>
+                        <input type="email">
+                    </div>
+
+                    <div class="campo">
+                        <label>Número telefónico:</label>
+                        <input type="tel">
+                    </div>
+                </div>
+
+                <label>Domicilio:</label>
+                <input type="text">
+
+                <label>Sexo:</label>
+
+                <div class="sexo">
+                    <label>
+                        <input type="radio" name="sexo">
+                        Masculino
+                    </label>
+
+                    <label>
+                        <input type="radio" name="sexo">
+                        Femenino
+                    </label>
+                </div>
+
+            </fieldset>
+
+            <!-- DATOS DEL TUTOR -->
+            <fieldset>
+                <legend>DATOS DEL TUTOR</legend>
+
+                <div class="fila">
+                    <div class="campo">
+                        <label>Nombre completo del tutor:</label>
+                        <input type="text">
+                    </div>
+
+                    <div class="campo">
+                        <label>Parentesco:</label>
+                        <input type="text">
+                    </div>
+                </div>
+
+                <div class="fila">
+                    <div class="campo">
+                        <label>Número telefónico:</label>
+                        <input type="tel">
+                    </div>
+
+                    <div class="campo">
+                        <label>Correo electrónico:</label>
+                        <input type="email">
+                    </div>
+                </div>
+
+            </fieldset>
+
+            <!-- ESCUELA -->
+            <fieldset>
+                <legend>ESCUELA DE PROCEDENCIA</legend>
+
+                <div class="fila">
+                    <div class="campo">
+                        <label>Nombre de la institución:</label>
+                        <input type="text">
+                    </div>
+
+                    <div class="campo">
+                        <label>Clave de la escuela:</label>
+                        <input type="text">
+                    </div>
+                </div>
+
+                <div class="fila">
+                    <div class="campo">
+                        <label>Promedio general:</label>
+                        <input type="text">
+                    </div>
+
+                    <div class="campo">
+                        <label>Grado a ingresar:</label>
+                        <input type="text">
+                    </div>
+                </div>
+
+            </fieldset>
+
+            <!-- FIRMAS -->
+            <div class="firmas">
+
+                <div class="firma">
+                    <p>________________________________</p>
+                    <h3>Firma del Alumno</h3>
+                </div>
+
+                <div class="firma">
+                    <p>________________________________</p>
+                    <h3>Firma del Tutor</h3>
+                </div>
+
+            </div>
+
+            <!-- BOTON -->
+            <button class="boton" type="submit">
+                Guardar Registro
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
